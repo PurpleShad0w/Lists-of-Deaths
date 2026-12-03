@@ -1,32 +1,65 @@
-character	killed by	death	type
-<1> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<1> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Peccatulum Irae Class 2	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Peccatulum Morositatis Class 2	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Peccatulum Irae Class 1	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Peccatulum Morositatis Class 1	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<5> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<5> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
-<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante	
+character	killed by	death	type	node
+<1> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20
+<1> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20 - Hard
+<1> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18
+<1> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18 - Hard
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17 - Hard
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18 - Hard
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19 - Hard
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22
+<2> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22 - Hard
+<2> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17
+<2> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17 - Hard
+<2> Peccatulum Irae Class 2	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21
+<2> Peccatulum Irae Class 2	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21 - Hard
+<2> Peccatulum Morositatis Class 2	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21
+<2> Peccatulum Morositatis Class 2	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21 - Hard
+<2> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22
+<2> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22 - Hard
+<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19
+<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19 - Hard
+<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22
+<2> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22 - Hard
+<3+> Blade Lineage members	Bamboo-hatted Kim | Carmen	Cut down by Bamboo-hatted Kim as a Distortion, orchestrated by Carmen		5.5-24
+<3> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22
+<3> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-22 - Hard
+<3> Peccatulum Irae Class 1	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21
+<3> Peccatulum Irae Class 1	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21 - Hard
+<3> Peccatulum Morositatis Class 1	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21
+<3> Peccatulum Morositatis Class 1	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-21 - Hard
+<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19
+<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19 - Hard
+<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20
+<3> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20 - Hard
+<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17
+<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17 - Hard
+<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20
+<3> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20 - Hard
+<4+> Kurokumo Clan members	Bamboo-hatted Kim | Carmen	Cut down by Bamboo-hatted Kim as a Distortion, orchestrated by Carmen		5.5-24
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-14
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-14 - Hard
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18 - Hard
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-19 - Hard
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20
+<4> Determined Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-20 - Hard
+<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17
+<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-17 - Hard
+<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18
+<4> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-18 - Hard
+<5> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-15
+<5> Adept Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-15 - Hard
+<5> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-16
+<5> Tired Kurokumo Henchwoman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-16 - Hard
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-14
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-14 - Hard
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-15
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-15 - Hard
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-16
+<6> Tense Kurokumo Henchman	Sinners | Dante	Slain by the Sinners, led by Dante		5.5-16 - Hard
+<7+> Blade Lineage members	Jun	Cut down by Kurokumo Clan members, led by Jun		5.5-24
 Aeng-du	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived

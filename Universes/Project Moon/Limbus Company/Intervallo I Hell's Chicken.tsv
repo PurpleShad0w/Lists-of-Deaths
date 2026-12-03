@@ -1,13 +1,14 @@
-character	killed by	death	type
-<10> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<10> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<10> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<1> Stunned K Corp. Checkpoint Security	Sinners | Dante	Slain by the Sinners, led by Dante	
-<2> Confused K Corp. Checkpoint Security	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Hazed K Corp. Checkpoint Security	Sinners | Dante	Slain by the Sinners, led by Dante	
-<3> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Confused K Corp. Checkpoint Security	Sinners | Dante	Slain by the Sinners, led by Dante	
-<4> Swamped K Corp. Checkpoint Security	Sinners | Dante	Slain by the Sinners, led by Dante	
-<8> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<8> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
-<9> Headchicken a.k.a. Bongy	Sinners | Dante	Slain by the Sinners, led by Dante	
+character	killed by	death	type	node
+<10> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-6
+<10> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-7
+<10> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-8
+<1> Stunned K Corp. Checkpoint Security	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-2
+<2> Confused K Corp. Checkpoint Security	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-2
+<3> Hazed K Corp. Checkpoint Security	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-2
+<3> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-10
+<3> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-9
+<4> Confused K Corp. Checkpoint Security	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-1
+<4> Swamped K Corp. Checkpoint Security	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-2
+<8> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-3
+<8> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-5
+<9> Headchicken a.k.a. Bongy	Sinners | Dante | Samjo	Slain by the Sinners, led by Dante, on request from Samjo		3.5-4

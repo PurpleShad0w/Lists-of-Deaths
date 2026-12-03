@@ -1,23 +1,23 @@
-character	killed by	death	type
-<1> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<1> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<1> Head Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<1> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<2> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<2> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<2> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<2> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<3> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-<3> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante	
-Don Quixote	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Faust	Panther	Impaled through the heart by Panther (undone by Dante)	undone
-Gregor	Panther	Impaled through the back by Panther (undone by Dante)	undone
-Heathcliff	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Hong Lu	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Ishmael	Wolf	Bisected by Wolf (undone by Dante)	undone
-Meursault	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Outis	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Rodion	Lion	Head smashed by Lion (undone by Dante)	undone
-Ryōshū	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Sinclair	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone
-Yi Sang	Wolf	Bisected by Wolf (undone by Dante)	undone
+character	killed by	death	type	node
+<1> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-2
+<1> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-3
+<1> Head Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-4
+<1> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-4
+<2> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-2
+<2> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-3
+<2> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-2
+<2> Sharp Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-3
+<3> Famished Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-4
+<3> Number-nuts Hooligan	Ishmael | Rodion | Faust | Gregor | Yi Sang | Dante	Slain by the Sinners on orders from Dante		0-4
+Don Quixote	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Faust	Panther	Impaled through the heart by Panther (undone by Dante)	undone	0-1
+Gregor	Panther	Impaled through the back by Panther (undone by Dante)	undone	0-1
+Heathcliff	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Hong Lu	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Ishmael	Wolf	Bisected by Wolf (undone by Dante)	undone	0-1
+Meursault	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Outis	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Rodion	Lion	Head smashed by Lion (undone by Dante)	undone	0-1
+Ryōshū	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Sinclair	Lion | Wolf | Panther	Murdered by Lion, Wolf or Panther (undone by Dante)	undone	0-1
+Yi Sang	Wolf	Bisected by Wolf (undone by Dante)	undone	0-1

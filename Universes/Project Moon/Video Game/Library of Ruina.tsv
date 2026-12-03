@@ -22,7 +22,7 @@ character	killed by	death	type
 <2> Ordinary Grade 8 Fixer	Roland | The Librarians (Urban Legend) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <2> Puppet	Netzach	Turned into a book by Netzach (released by Angela)	revived
 <2> Yun's Fixer	Roland | Angela | Carmen	Turned into a book by Roland on orders from Angela, orchestrated by Carmen (released by Angela)	revived
-<300,000+> City Residents	The Pianist | Carmen	Assimilated and/or massacred by the Pianist Distortion, orchestrated by Carmen	
+<300,000+> City Residents	Pianist | Carmen	Assimilated and/or massacred by the Pianist Distortion, orchestrated by Carmen	
 <3> Backstreets Butcher	Roland | Angela | Carmen	Turned into a book by Roland on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <3> Blade Lineage Cutthroat	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <3> Hook Fixer	Roland | The Librarians (Canard) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
@@ -58,7 +58,7 @@ character	killed by	death	type
 <7> Liu S. Section 2 Fixer	Roland | The Librarians (Star of the City) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <7> Love Townsperson	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <7> Seven Association Fixer	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
-<80,000+> District 22 Nest Residents	The Crying Children | Carmen	Massacred by the Crying Children Distortion, orchestrated by Carmen	
+<80,000+> District 22 Nest Residents	Crying Children | Carmen	Massacred by the Crying Children Distortion, orchestrated by Carmen	
 <8> Hana S. Section 3 Fixer	Roland | The Librarians (Star of the City II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <8> Puppet	Roland | The Librarians (Urban Nightmare) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 <8> Thumb Soldato	Roland | The Librarians (Urban Nightmare II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
@@ -70,7 +70,7 @@ Alpha	Roland | The Librarians (Urban Legend) | Angela | Carmen	Turned into a boo
 Angela	???	Slain by ??? (Pale Librarian of Death Ending)	non-canon
 Angela	Roland	Decapitated by Roland (The Black Silence Ending)	non-canon
 Angelica	Chesed	Destroyed when Jae-heon was booked by Chesed	
-Angelica	The Pianist | Carmen	Assimilated into the Pianist's piano, orchestrated by Carmen (resurrected as a Puppet by Jae-heon)	revived
+Angelica	Pianist | Carmen	Assimilated into the Pianist's piano, orchestrated by Carmen (resurrected as a Puppet by Jae-heon)	revived
 Anton	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Argalia	Roland	Stabbed by Roland	
 Argalia	Roland	Turned into a book by Roland (released by Angela)	revived
@@ -177,13 +177,14 @@ Pameli	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a bo
 Pete	Roland | Angela | Carmen	Turned into a book by Roland on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Philip	Malkuth	Turned into a book by Malkuth (released by Angela)	revived
 Philip	Roland | The Librarians (Star of the City II)	Slain by Roland and the librarians	
+Pianist	Roland	Slain by Roland	
 Pierre	Roland | The Librarians (Canard) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Pluto	Hokma	Turned into a book by Hokma (released by Angela)	revived
 Pluto	Roland | The Librarians (Star of the City II)	Slain by Roland and the librarians	
 Rain	Roland | The Librarians (Urban Legend) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Roland		Stabbed in the back with multiple weapons by unknown assailants (The Black Silence Ending)	non-canon
 Roland	Angela	Turned into a book by Angela (Pale Librarian of Death Ending)	non-canon
-Roland and Angelica's unborn child	The Pianist | Carmen	Assimilated into the Pianist's piano, orchestrated by Carmen	
+Roland and Angelica's unborn child	Pianist | Carmen	Assimilated into the Pianist's piano, orchestrated by Carmen	
 Rose	Roland | The Librarians (Urban Nightmare II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Rudolph	Roland | The Librarians (Star of the City II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Rudolph	Roland | The Librarians (Star of the City II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
@@ -197,14 +198,13 @@ Tamaki	Roland | The Librarians (Urban Legend) | Angela | Carmen	Turned into a bo
 Tanya	Gebura	Turned into a book by Gebura (released by Angela)	revived
 Tanya	Roland | The Librarians (Star of the City II)	Slain by Roland and the librarians	
 Tenma	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
-The Pianist	Roland	Slain by Roland	
-The Vermilion Cross	Binah	Perished when Elena was booked by Binah	
-The Vermilion Cross	The Reverberation Ensemble	Murdered by the Reverberation Ensemble (revived by Elena)	revived
 Thelma	Wang | Argalia	Sliced into pieces by Wang on orders from Argalia	
 Tiphereth	Angela	Turned into a book by Angela (Pale Librarian of Death Ending)	non-canon
 Tomerry	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Valentin	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Valerie	Roland | The Librarians (Urban Plague) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
+Vermilion Cross	Binah	Perished when Elena was booked by Binah	
+Vermilion Cross	The Reverberation Ensemble	Murdered by the Reverberation Ensemble (revived by Elena)	revived
 Walter	Roland | The Librarians (Urban Legend) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Wang	Roland | The Librarians (Urban Nightmare II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
 Xiao	Roland | The Librarians (Star of the City II) | Angela | Carmen	Turned into a book by Roland and the librarians on orders from Angela, orchestrated by Carmen (released by Angela)	revived
