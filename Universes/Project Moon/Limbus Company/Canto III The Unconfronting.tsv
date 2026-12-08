@@ -26,6 +26,7 @@ character	killed by	death	type	node
 <1> Joyous N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-20
 <1> Joyous N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
 <1> Joyous N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
+<1> N Corp. Inquisitor	Sinclair | Dante	Head crushed by Sinclair, led by Dante		3-18
 <1> Obsessive N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-13
 <1> Obsessive N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-16
 <1> Obsessive N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-20
@@ -105,6 +106,8 @@ character	killed by	death	type	node
 <2> Worshipping N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
 <2> Worshipping N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
 <2> Worshipping N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
+<3+> Calw villagers	Guido | Kromer	Nailed by Guido and the Inquisitors on orders from Kromer (several mentioned)		3-15
+<3+> LCCB members	Guido | Kromer	Hung and nailed by Guido and the Inquisitors on orders from Kromer (several mentioned)		3-18
 <3> Compliant N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-13
 <3> Compliant N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-14
 <3> Number-nuts Hooligan	Sinners | Dante	Slain by the Sinners, led by Dante		3-2
@@ -125,32 +128,44 @@ character	killed by	death	type	node
 <5> Sadistic N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-22
 <5> Servile N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-11
 <6> Servile N Corp. Inquisitor	Sinners | Dante	Slain by the Sinners, led by Dante		3-10
+Don Quixote	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Don Quixote	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Don Quixote	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
 Effie	Kromer | Outis | Dante	Impaled and grafted with prosthetics by Kromer, put down out of mercy by Outis on orders from Dante		3-17
+Faust	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Faust	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Faust	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Gregor	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Gregor	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Gregor	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
-Guido	Saude | Sinclair	Shot in the head by Saude after being stabbed in the back with a nail by Sinclair		3-22
+Guido	Saude | Sinclair | Dante	Shot in the head by Saude after being stabbed in the back with a nail by Sinclair, led by Dante		3-22
+Heathcliff	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Heathcliff	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Heathcliff	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Hong Lu	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Hong Lu	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Hong Lu	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Ishmael	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Ishmael	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Ishmael	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
 Kromer	Demian	Cleaved in half by Demian		3-22
+Meursault	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Meursault	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Meursault	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Outis	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Outis	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Outis	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Rodion	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Rodion	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Rodion	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Ryōshū	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Ryōshū	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Ryōshū	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
+Sinclair	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Sinclair	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7
 Sinclair's father	Kromer | Guido	Hammered with nails by Kromer and Guido		3-22
 Sinclair's mother	Kromer | Guido	Hammered with nails by Kromer and Guido		3-22
 Sinclair's older sister	Kromer | Guido	Hammered with nails by Kromer and Guido		3-22
+Yi Sang	Guido | Kromer	Possibly murdered by Guido on orders from Kromer during his first fight with the Sinners (mentioned to have killed several of them, however it is unspecified which ones) (undone by Dante)	undone	3-18
 Yi Sang	Kromer	Melted by Kromer (undone by Dante)	undone	3-22
 Yi Sang	Siegfried	Blasted with energy by Siegfried (undone by Dante)	undone	3-7

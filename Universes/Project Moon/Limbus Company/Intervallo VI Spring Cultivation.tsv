@@ -1,6 +1,8 @@
-character	killed by	death	type
-<3> Si branch members	Wei	Slaughtered by Wei	
-Fixer of the Cerulean Heaven		Died from unknown causes	
-Night Drifter	Jia Xichun | Jia Yuanchun	Cut down by Jia Xichun or succumbed to a poisonous wound from the Heishou of the Si Branch sent by Jia Yuanchun	
-Shi Sunzhen		Torn limb from limb as a capital punishment	
-Yue Fei		Perished in a duel	
+character	killed by	death	type	node
+<3+> Fixer of the Cerulean Heaven's comrades		Fell one by one while buying time for the Fixer of the Cerulean Heaven (several mentioned)		8.5-4
+<3> Si Branch Heishou	Wei	Slaughtered by Wei		8.5-8
+Fixer of the Cerulean Heaven		Died from unknown causes		8.5-4
+Night Drifter	Jia Xichun | Dante | Jia Yuanchun | Night Drifter	Cut down by Jia Xichun, led by Dante, or succumbed to a poisonous wound from the Heishou of the Si Branch sent by Jia Yuanchun he purposefully sustained while shielding Jia Xichun		8.5-11
+Night Drifter's daughter		Died from unknown causes on a Restructuring Day		8.5-11
+Shi Sunzhen		Torn limb from limb as a capital punishment		8.5-4
+Yue Fei		Perished in a duel		8.5-4
