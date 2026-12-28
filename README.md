@@ -29,7 +29,7 @@
 
 | universe                    | entry                                                                            | deaths              | named_deaths   | unique_deaths   |
 |-----------------------------|----------------------------------------------------------------------------------|---------------------|----------------|-----------------|
-| **\***                      | **\***                                                                           | **258,205,206,548** | **4,155,763**  | **4,031**       |
+| **\***                      | **\***                                                                           | **271,584,124,561** | **4,155,838**  | **4,069**       |
 | **AI The Somnium Files**    | **\***                                                                           | **33**              | **29**         | **23**          |
 | AI The Somnium Files        | Video Game / AI The Somnium Files                                                | 25                  | 21             | 15              |
 | AI The Somnium Files        | Video Game / AI The Somnium Files - nirvanA Initiative                           | 8                   | 8              | 8               |
@@ -85,6 +85,10 @@
 | Final Fantasy               | XIII / Video Game / Final Fantasy XIII                                           | 237                 | 27             | 27              |
 | Final Fantasy               | XIII / Video Game / Final Fantasy XIII-2                                         | 545                 | 273            | 44              |
 | Final Fantasy               | XIII / Video Game / Lightning Returns Final Fantasy XIII                         | 200,068,428         | 243            | 242             |
+| **Future Diary**            | **\***                                                                           | **13,378,918,013**  | **75**         | **38**          |
+| Future Diary                | Manga / Future Diary                                                             | 13,378,917,971      | 71             | 37              |
+| Future Diary                | Manga / Future Diary Mosaic                                                      | 40                  | 2              | 1               |
+| Future Diary                | Manga / Future Diary Paradox                                                     | 2                   | 2              | 2               |
 | **Hollow Knight**           | **\***                                                                           | **5,384**           | **163**        | **135**         |
 | Hollow Knight               | Video Game / Hollow Knight                                                       | 2,105               | 98             | 76              |
 | Hollow Knight               | Video Game / Hollow Knight Silksong                                              | 3,279               | 65             | 59              |
