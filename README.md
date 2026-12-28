@@ -29,7 +29,7 @@
 
 | universe                    | entry                                                                            | deaths              | named_deaths   | unique_deaths   |
 |-----------------------------|----------------------------------------------------------------------------------|---------------------|----------------|-----------------|
-| **\***                      | **\***                                                                           | **271,584,124,561** | **4,155,838**  | **4,069**       |
+| **\***                      | **\***                                                                           | **271,581,286,610** | **4,155,699**  | **3,931**       |
 | **AI The Somnium Files**    | **\***                                                                           | **33**              | **29**         | **23**          |
 | AI The Somnium Files        | Video Game / AI The Somnium Files                                                | 25                  | 21             | 15              |
 | AI The Somnium Files        | Video Game / AI The Somnium Files - nirvanA Initiative                           | 8                   | 8              | 8               |
@@ -53,8 +53,6 @@
 | As the Gods Will            | Manga / As the Gods Will                                                         | 3,000,118           | 43             | 43              |
 | As the Gods Will            | Manga / As the Gods Will The Second Series                                       | 9,186               | 443            | 440             |
 | As the Gods Will            | Manga / As the Gods Will Zero                                                    | 1,098               | 4              | 4               |
-| **Attack on Titan**         | **\***                                                                           | **2,837,951**       | **139**        | **138**         |
-| Attack on Titan             | Attack on Titan                                                                  | 2,837,951           | 139            | 138             |
 | **Attorney of the Arcane**  | **\***                                                                           | **18**              | **18**         | **17**          |
 | Attorney of the Arcane      | Video Game / Tyrion Cuthbert Attorney of the Arcane                              | 18                  | 18             | 17              |
 | **Barry**                   | **\***                                                                           | **145**             | **47**         | **47**          |
@@ -162,7 +160,7 @@
 | The Golden Idol             | Video Game / The Case of the Golden Idol                                         | 45                  | 32             | 32              |
 | The Golden Idol             | Video Game / The Rise of the Golden Idol                                         | 61                  | 57             | 56              |
 | **The Mentalist**           | **\***                                                                           | **1,150,952**       | **449**        | **449**         |
-| The Mentalist               | The Mentalist                                                                    | 1,150,952           | 449            | 449             |
+| The Mentalist               | TV Show / The Mentalist                                                          | 1,150,952           | 449            | 449             |
 | **The Perfect Run**         | **\***                                                                           | **4,024,539,690**   | **2,010,930**  | **89**          |
 | The Perfect Run             | Web Novel / The Perfect Run                                                      | 4,011,539,231       | 2,010,628      | 83              |
 | The Perfect Run             | Web Novel / The Perfect Run Bad Runs                                             | 13,000,459          | 302            | 35              |
